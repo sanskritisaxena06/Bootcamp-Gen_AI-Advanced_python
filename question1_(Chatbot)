@@ -1,0 +1,122 @@
+print("==============================================")
+print("          STUDENT CHATBOT - MITRO             ")
+print("==============================================")
+
+print("Chatbot(Mitro): Hello! Welcome to Student Assistant.")
+print("Chatbot(Mitro): Ask me anything about Computer Science.")
+print("Chatbot(Mitro): Type 'exit' to stop the chatbot.")
+
+while True:
+
+    user_input = input("\nYou: ").lower().strip()
+
+    # Greetings
+    if user_input in ['hello', 'hi', 'hey']:
+        print("Mitro: Hello! How can I help you?")
+
+    elif user_input == 'how are you?':
+        print("Mitro: I am fine! How are you?")
+
+    elif user_input == 'what is your name?':
+        print("Mitro: My name is Mitro. I am your Student Assistant.")
+
+    # Computer Science
+    elif user_input in ['what is computer science?', 'computer science']:
+        print("Mitro: Computer Science is the study of computers,")
+        print("programming, algorithms and computational systems.")
+
+    # Artificial Intelligence
+    elif user_input in ['what is ai?', 'ai']:
+        print("Mitro: Artificial Intelligence (AI) is a technology")
+        print("that enables machines to perform tasks like humans.")
+
+    # Machine Learning
+    elif user_input in ['what is ml?', 'ml']:
+        print("Mitro: Machine Learning is a branch of AI that")
+        print("allows computers to learn from data.")
+
+    # Deep Learning
+    elif user_input in ['what is dl?', 'dl']:
+        print("Mitro: Deep Learning is a subset of Machine Learning")
+        print("that uses artificial neural networks.")
+
+    # Generative AI
+    elif user_input in ['what is generative ai?', 'generative ai']:
+        print("Mitro: Generative AI creates new content such as")
+        print("text, images, music and videos.")
+
+    # Agentic AI
+    elif user_input in ['what is agentic ai?', 'agentic ai']:
+        print("Mitro: Agentic AI refers to AI systems that can")
+        print("plan, make decisions and perform tasks autonomously.")
+
+    # Python
+    elif user_input in ['python', 'what is python?', 'what is python']:
+        print("Mitro: Python is a high-level, interpreted")
+        print("programming language known for its simplicity.")
+
+    # Operators
+    elif user_input in ['what are operators?', 'operators']:
+        print("Mitro: Operators are symbols used to perform")
+        print("operations on variables and values.")
+        print("Examples: +, -, *, /, %, //, **")
+
+    # Data Types
+    elif user_input in ['what are data types?', 'data types']:
+        print("Mitro: Data types define the type of data.")
+        print("Examples: int, float, str, bool, list, tuple, set, dict.")
+
+    # Variables
+    elif user_input in ['what is a variable?', 'variable']:
+        print("Mitro: A variable is a name used to store data.")
+
+    # List
+    elif user_input in ['what is a list?', 'list']:
+        print("Mitro: A list is an ordered and mutable collection.")
+
+    # Tuple
+    elif user_input in ['what is a tuple?', 'tuple']:
+        print("Mitro: A tuple is an ordered and immutable collection.")
+
+    # Dictionary
+    elif user_input in ['what is a dictionary?', 'dictionary']:
+        print("Mitro: A dictionary stores data in key-value pairs.")
+
+    # Set
+    elif user_input in ['what is a set?', 'set']:
+        print("Mitro: A set is an unordered collection of unique elements.")
+
+    # Function
+    elif user_input in ['what is a function?', 'function']:
+        print("Mitro: A function is a reusable block of code.")
+
+    # Loop
+    elif user_input in ['what is a loop?', 'loop']:
+        print("Mitro: A loop is used to execute a block of code repeatedly.")
+
+    # Conditional Statements
+    elif user_input in ['what is if else?', 'if else']:
+        print("Mitro: If-else statements are used for decision making.")
+
+    # Database
+    elif user_input in ['what is database?', 'database']:
+        print("Mitro: A database is an organized collection of data.")
+
+    # Algorithm
+    elif user_input in ['what is an algorithm?', 'algorithm']:
+        print("Mitro: An algorithm is a step-by-step procedure")
+        print("to solve a particular problem.")
+
+    # Data Structure
+    elif user_input in ['what is data structure?', 'data structure']:
+        print("Mitro: A data structure is a way of organizing")
+        print("and storing data efficiently.")
+
+    # Exit
+    elif user_input == 'exit':
+        print("Mitro: Goodbye! Have a nice day.")
+        break
+
+    else:
+        print("Mitro: Sorry, I don't understand your question.")
+        print("Mitro: Please ask another Computer Science question.")

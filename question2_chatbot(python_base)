@@ -1,0 +1,191 @@
+print("==============================================")
+print("             QUIZ CHATBOT - MITRO             ")
+print("==============================================")
+
+print("Welcome to the Computer Science Quiz!")
+
+name = input("Enter your name: ")
+
+print("\nHello", name, "! Let's start the quiz.")
+
+print("\nSelect Difficulty Level:")
+print("1. Basic")
+print("2. Intermediate")
+print("3. Advanced")
+
+level = input("\nEnter your choice (1-3): ")
+
+# BASIC LEVEL
+basic_questions = [
+    {
+        "question": "1. What is Python?",
+        "options": ["A. Database", "B. Programming Language",
+                    "C. Operating System", "D. Browser"],
+        "answer": "B"
+    },
+    {
+        "question": "2. Which keyword is used to define a function?",
+        "options": ["A. function", "B. define",
+                    "C. def", "D. fun"],
+        "answer": "C"
+    },
+    {
+        "question": "3. Which data type stores True or False?",
+        "options": ["A. int", "B. str",
+                    "C. float", "D. bool"],
+        "answer": "D"
+    },
+    {
+        "question": "4. What does AI stand for?",
+        "options": ["A. Artificial Intelligence",
+                    "B. Automatic Internet",
+                    "C. Advanced Information",
+                    "D. Artificial Internet"],
+        "answer": "A"
+    },
+    {
+        "question": "5. Which symbol is used for multiplication?",
+        "options": ["A. +", "B. -", "C. *", "D. /"],
+        "answer": "C"
+    }
+]
+
+# INTERMEDIATE LEVEL
+intermediate_questions = [
+    {
+        "question": "1. Which library is commonly used for data analysis?",
+        "options": ["A. Pandas", "B. Turtle",
+                    "C. Tkinter", "D. Random"],
+        "answer": "A"
+    },
+    {
+        "question": "2. ML is a subset of which field?",
+        "options": ["A. Database", "B. AI",
+                    "C. Networking", "D. Operating System"],
+        "answer": "B"
+    },
+    {
+        "question": "3. Which data structure follows LIFO?",
+        "options": ["A. Queue", "B. Array",
+                    "C. Stack", "D. Linked List"],
+        "answer": "C"
+    },
+    {
+        "question": "4. Which method is used to add an element to a list?",
+        "options": ["A. insert()", "B. append()",
+                    "C. add()", "D. push()"],
+        "answer": "B"
+    },
+    {
+        "question": "5. What is Deep Learning based on?",
+        "options": ["A. Neural Networks", "B. HTML",
+                    "C. SQL", "D. CSS"],
+        "answer": "A"
+    }
+]
+
+# ADVANCED LEVEL
+advanced_questions = [
+    {
+        "question": "1. Which algorithm is commonly used for classification?",
+        "options": ["A. Linear Regression",
+                    "B. Logistic Regression",
+                    "C. K-Means",
+                    "D. PCA"],
+        "answer": "B"
+    },
+    {
+        "question": "2. What is the average time complexity of Quick Sort?",
+        "options": ["A. O(n)", "B. O(n²)",
+                    "C. O(n log n)", "D. O(log n)"],
+        "answer": "C"
+    },
+    {
+        "question": "3. Which technique helps prevent overfitting in ML?",
+        "options": ["A. Regularization",
+                    "B. Data duplication",
+                    "C. Removing all features",
+                    "D. Increasing noise"],
+        "answer": "A"
+    },
+    {
+        "question": "4. Which neural network is commonly used for image recognition?",
+        "options": ["A. CNN", "B. RNN",
+                    "C. Linear Regression", "D. Decision Tree"],
+        "answer": "A"
+    },
+    {
+        "question": "5. Which data structure uses FIFO?",
+        "options": ["A. Stack", "B. Queue",
+                    "C. Tree", "D. Graph"],
+        "answer": "B"
+    }
+]
+
+# SELECT QUESTIONS
+if level == '1':
+    questions = basic_questions
+    print("\nYou selected BASIC LEVEL!")
+
+elif level == '2':
+    questions = intermediate_questions
+    print("\nYou selected INTERMEDIATE LEVEL!")
+
+elif level == '3':
+    questions = advanced_questions
+    print("\nYou selected ADVANCED LEVEL!")
+
+else:
+    print("Invalid choice! Please restart the quiz.")
+    questions = []
+
+# QUIZ START
+score = 0
+
+if questions:
+
+    for q in questions:
+
+        print("\n" + q["question"])
+
+        for option in q["options"]:
+            print(option)
+
+        answer = input("Enter your answer (A/B/C/D): ").upper().strip()
+
+        if answer == q["answer"]:
+            print("Correct Answer!")
+            score += 1
+
+        else:
+            print("Wrong Answer!")
+            print("Correct Answer:", q["answer"])
+
+    # RESULT
+    total = len(questions)
+    percentage = (score / total) * 100
+
+    print("\n==============================================")
+    print("                 QUIZ RESULT                  ")
+    print("==============================================")
+
+    print("Student Name:", name)
+    print("Total Questions:", total)
+    print("Correct Answers:", score)
+    print("Wrong Answers:", total - score)
+    print("Final Score:", str(score) + "/" + str(total))
+    print("Percentage:", percentage, "%")
+
+    if percentage >= 80:
+        print("Performance: Excellent!")
+
+    elif percentage >= 60:
+        print("Performance: Very Good!")
+
+    elif percentage >= 40:
+        print("Performance: Good! Keep Practicing.")
+
+    else:
+        print("Performance: Need More Practice.")
+
+    print("\nThank you for participating in the quiz!")
