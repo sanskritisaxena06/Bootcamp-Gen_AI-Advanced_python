@@ -1,0 +1,35 @@
+
+from google import genai
+
+# Enter your Gemini API Key
+API_KEY = "YOUR_API_KEY_HERE"
+
+client = genai.Client(api_key=API_KEY)
+
+print("================================")
+print("       AI SMART CALCULATOR")
+print("================================")
+
+while True:
+    question = input("\nEnter your calculation (or exit): ")
+
+    if question.lower() == "exit":
+        print("Thank you for using AI Calculator!")
+        break
+
+    try:
+        response = client.models.generate_content(
+            model="gemini-2.5-flash",
+            contents=f"""
+            You are a mathematical calculator.
+            Solve the following mathematical problem.
+            Give the correct answer with a short explanation.
+
+            Problem: {question}
+            """
+        )
+
+        print("\nResult:", response.text)
+
+    except Exception as e:
+        print("Error:", e)
